@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card">
+  <!-- BAGIAN FOTO -->
+  <div class="box left" onclick="openGallery()">
+    <div class="icon">📸</div>
+    <p>Foto Kamu</p>
+  </div>
+
+  <!-- BAGIAN SURAT -->
+  <div class="box right" onclick="openLetter()">
+    <div class="icon">✉️</div>
+    <p>Surat</p>
+  </div>
+</div>
+
+<!-- POPUP GALERI -->
+<div id="gallery" class="popup hidden">
+  <div class="popup-content">
+    <span class="close" onclick="closeGallery()">✖</span>
+
+    <div class="gallery-grid">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.50 AM.jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.50 AM (3).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.50 AM (2).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.50 AM (1).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.49 AM.jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.49 AM (4).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.49 AM (3).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.49 AM (3).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.49 AM (2).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.49 AM (1).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.48 AM.jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.48 AM (4).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.48 AM (3).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.48 AM (2).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.48 AM (1).jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.47 AM.jpeg">
+      <img src="images/WhatsApp Image 2026-03-18 at 4.49.47 AM (1).jpeg">
+    </div>
+
+  </div>
+</div>
+
+<!-- POPUP SURAT -->
+<div id="letter" class="popup hidden">
+  <div class="popup-content">
+    <span class="close" onclick="closeLetter()">✖</span>
+
+    <p>
+      hii princess i made you a web according to what i told you, 
+      i know maybe this is excessive but this is purely my own will, 
+      here i want to say take good care of yourself, don't be late eating, 
+      don't always emphasize your feelings, i don't know how you feel because 
+      you can't tell me but isokey, i want to get your mood back but yaa i don't know how, 
+      don't be lazy to study, you said you want to be a legal expert, a psychologist, 
+      and want to make what you wanted to do when you were little come true, 
+      I know you can, and don't always say "i can handle all this" yaa, 
+      you are also human you have feelings 💖
+    </p>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
